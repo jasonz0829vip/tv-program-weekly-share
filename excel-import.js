@@ -19,9 +19,11 @@ const isInteger=x=>Number.isSafeInteger(x)&&x>=0;
 const isMoney=x=>typeof x==='number'&&Number.isFinite(x)&&x>=0&&x<=1000000000&&/^(?:0|[1-9][0-9]*)(?:\.[0-9]{1,2})?$/.test(String(x));
 const cents=x=>Math.round(x*100);
 // Exact title shared by this route worksheet's A1 and the financial summary.
+const ZHANGZHOU_KINMEN_ALIASES=['不一样漳州金门','不一样的漳州+金门7天6晚'];
 const SPAIN_PORTUGAL_NAME='西葡（马进巴回）';
 const SPAIN_PORTUGAL_TITLE='西班牙+葡萄牙（马德里进巴塞罗那回）13日游';
 const canonical=name=>{
+  if(ZHANGZHOU_KINMEN_ALIASES.includes(str(name)))return ZHANGZHOU_KINMEN_ALIASES[1];
   if(['意大利一地','意大利一地16日游'].includes(String(name||'').trim()))return '意大利一地16日游';
   if([SPAIN_PORTUGAL_NAME,SPAIN_PORTUGAL_TITLE].includes(String(name||'').trim()))return SPAIN_PORTUGAL_NAME;
   let n=String(name||'').replace(/\s+/g,'').replace(/[-·_（）()]/g,'');
@@ -188,8 +190,9 @@ function sessionEntries(sheetName,rows,context){
 function sniffProgram(text,names){
   const t=str(text).replace(/\s+/g,'');
   if(['意大利一地','意大利一地16日游'].includes(t)&&names.includes('意大利一地16日游'))return '意大利一地16日游';
+  if(ZHANGZHOU_KINMEN_ALIASES.includes(t)&&names.includes(ZHANGZHOU_KINMEN_ALIASES[1]))return ZHANGZHOU_KINMEN_ALIASES[1];
   if(t===SPAIN_PORTUGAL_TITLE&&names.includes(SPAIN_PORTUGAL_NAME))return SPAIN_PORTUGAL_NAME;
-  for(const name of names)if(t.includes(name)||t.includes(name.replace('新加坡·马来西亚','新马')))return name;
+  for(const name of names)if(name!==ZHANGZHOU_KINMEN_ALIASES[1]&&(t.includes(name)||t.includes(name.replace('新加坡·马来西亚','新马'))))return name;
   if(/新马|马来西亚|新加坡/.test(t)&&names.includes('新加坡·马来西亚'))return '新加坡·马来西亚';
   if(/清远|肇庆/.test(t)&&names.includes('清远肇庆'))return '清远肇庆';
   if(/福建|泰宁/.test(t)&&names.includes('福建泰宁'))return '福建泰宁';
@@ -264,6 +267,7 @@ function paymentData(rows,names,context,merges=null){
     // not to two candidates and a blocking error.
     const exactCandidates=strictOwnership?names.filter(n=>{
       const t=str(label).replace(/\s+/g,'');
+      if(n===ZHANGZHOU_KINMEN_ALIASES[1])return ZHANGZHOU_KINMEN_ALIASES.includes(t);
       return t.includes(n)||t.includes(n.replace('新加坡·马来西亚','新马'));
     }):[];
     const fuzzyCandidates=strictOwnership?names.filter(n=>sniffProgram(label,[n])===n):[];

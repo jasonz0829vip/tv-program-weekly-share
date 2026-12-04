@@ -86,3 +86,21 @@ test('Singapore-Malaysia finance still resolves through the keyword fallback',()
   assert.deepEqual(p.blocking,[]);
   assert.equal(p.snapshot.paymentSummary.length,1);assert.equal(p.snapshot.paymentSummary[0].program,'新加坡·马来西亚');assert.equal(p.snapshot.paymentSummary[0].amount,1000);
 });
+
+// Exact aliases only: similar nearby itineraries must not inherit this payment.
+test('Zhangzhou-Kinmen worksheet and full title share one route',()=>{
+  const sheet='不一样漳州金门', title='不一样的漳州+金门7天6晚';
+  const sessions=[];
+  for(const [label,hour,count] of [['12月3日首播','17',2],['12月4日重播','09',1]]){
+    sessions.push([label],...Array.from({length:6},(_,i)=>[null,hour+':'+(30+i*5)+'-'+(i===5?String(Number(hour)+1).padStart(2,'0')+':00':hour+':'+(35+i*5)),count]),[null,'合计',count*6,null,1]);
+  }
+  const parse=owner=>parser.parseMatrices({[sheet]:sessions,'汇总数据':[[owner,'12/3首播',12,null,1,2,3,1234.56],[null,'12/4首播',6,null,1]]},{year:2026,sheetMerges:{'汇总数据':[]}});
+  const good=parse(title);
+  assert.deepEqual(good.blocking,[]);
+  assert.deepEqual(good.snapshot.records.map(r=>[r.program,r.date,r.type]),[[title,'2026-12-03','首播'],[title,'2026-12-04','重播']]);
+  assert.deepEqual(good.snapshot.paymentSummary.map(r=>[r.program,r.amount,r.fullOrders,r.fullPersons]),[[title,1234.56,2,3]]);
+  for(const other of ['不一样的漳州+金门6天5晚','泉州、漳州、金门高动6日游']){
+    const rejected=parse(other);assert.match(rejected.blocking.join(''),/无法确认归属线路/);
+    assert.equal(rejected.snapshot.paymentSummary.length,0);
+  }
+});
