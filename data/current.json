@@ -1,13 +1,13 @@
 {
   "ok": true,
-  "version": "2026-12-10T04-41-06-183Z-6c3bcb35",
-  "updatedAt": "2026-12-10T04:41:06.183Z",
-  "mirroredAt": "2026-12-10T10:34:00.511Z",
+  "version": "2026-12-11T05-52-54-431Z-a212f947",
+  "updatedAt": "2026-12-11T05:52:54.431Z",
+  "mirroredAt": "2026-12-11T20:13:33.653Z",
   "snapshot": {
     "schemaVersion": 2,
     "source": {
       "name": "都市频道脱敏经营汇总",
-      "hash": "44c4117fe22747ae74656f6e41820b514caeaa5023a218d364914c273eeba659",
+      "hash": "5cb3cd64d610251141dc059a46a2fe87e9eb336e45f0dafaa7f01b9384f5fef5",
       "sheets": 29,
       "notes": "此文件仅包含已核验的经营场次、线路、金额和指标。原始Excel、客户身份信息不公开。"
     },
@@ -3101,6 +3101,66 @@
             "definition": "原始Excel对应时段新增扫码数"
           }
         }
+      },
+      {
+        "date": "2026-12-10",
+        "program": "新加坡·马来西亚",
+        "type": "重播",
+        "startTime": "17:30",
+        "scans": 80,
+        "orders": 11,
+        "first30": 75,
+        "after30": 5,
+        "phone": 1,
+        "group": null,
+        "fiveMinute": {
+          "mode": "increment",
+          "values": [
+            1,
+            14,
+            4,
+            23,
+            14,
+            19
+          ],
+          "source": {
+            "sheet": "新马",
+            "valueCells": "C123:C128",
+            "timeCells": "B123:B128",
+            "totalCell": "C135",
+            "definition": "原始Excel对应时段新增扫码数"
+          }
+        }
+      },
+      {
+        "date": "2026-12-11",
+        "program": "新加坡·马来西亚",
+        "type": "重播",
+        "startTime": "09:30",
+        "scans": 27,
+        "orders": 5,
+        "first30": 24,
+        "after30": 3,
+        "phone": 3,
+        "group": null,
+        "fiveMinute": {
+          "mode": "increment",
+          "values": [
+            1,
+            2,
+            5,
+            1,
+            11,
+            4
+          ],
+          "source": {
+            "sheet": "新马",
+            "valueCells": "C139:C144",
+            "timeCells": "B139:B144",
+            "totalCell": "C149",
+            "definition": "原始Excel对应时段新增扫码数"
+          }
+        }
       }
     ],
     "paymentSummary": [
@@ -3113,9 +3173,9 @@
       },
       {
         "program": "新加坡·马来西亚",
-        "amount": 431116.28,
-        "fullOrders": 28,
-        "fullPersons": 54,
+        "amount": 494965.28,
+        "fullOrders": 32,
+        "fullPersons": 62,
         "source": "汇总数据 F:G:H"
       },
       {
@@ -3280,7 +3340,7 @@
         "unit": "元/人",
         "valuesByProgram": {
           "清远肇庆": 3207.08,
-          "新加坡·马来西亚": 7983.63,
+          "新加坡·马来西亚": 7983.31,
           "福建泰宁": 2847.89,
           "越南全景": 5615.53,
           "拈花湾": 1527.38,
@@ -3317,13 +3377,13 @@
         {
           "sourceProduct": "新加坡马来西亚8日游",
           "sourceRow": 11,
-          "scanCount": 643,
-          "paidByOrder": 28,
-          "followingUp": 0,
+          "scanCount": 750,
+          "paidByOrder": 32,
+          "followingUp": 6,
           "notInterested": 65,
-          "unclassifiedRemainder": 550,
-          "paidAmount": 431116.28,
-          "otherConsumptionAmount": 118459.9
+          "unclassifiedRemainder": 647,
+          "paidAmount": 494965.28,
+          "otherConsumptionAmount": 114715.9
         },
         {
           "sourceProduct": "福建泰宁大金湖上清溪双高5日游",
@@ -3334,7 +3394,7 @@
           "notInterested": 22,
           "unclassifiedRemainder": 153,
           "paidAmount": 51262,
-          "otherConsumptionAmount": 53881.81
+          "otherConsumptionAmount": 54597.81
         },
         {
           "sourceProduct": "越南全景7日游",
@@ -3345,7 +3405,7 @@
           "notInterested": 39,
           "unclassifiedRemainder": 623,
           "paidAmount": 241468,
-          "otherConsumptionAmount": 130261
+          "otherConsumptionAmount": 131538
         },
         {
           "sourceProduct": "不一样的拈花湾4天3晚",
@@ -3356,7 +3416,7 @@
           "notInterested": 15,
           "unclassifiedRemainder": 373,
           "paidAmount": 12219,
-          "otherConsumptionAmount": 44143.8
+          "otherConsumptionAmount": 44527.8
         },
         {
           "sourceProduct": "西班牙+葡萄牙（马德里进巴塞罗那回）13日游",
@@ -3451,11 +3511,11 @@
           "sourceRow": 78,
           "scanCount": 272,
           "paidByOrder": 7,
-          "followingUp": 5,
+          "followingUp": 2,
           "notInterested": 7,
-          "unclassifiedRemainder": 253,
+          "unclassifiedRemainder": 256,
           "paidAmount": 142964,
-          "otherConsumptionAmount": 17966
+          "otherConsumptionAmount": 18550
         },
         {
           "sourceProduct": "东方明珠1日游",
@@ -3517,11 +3577,11 @@
           "sourceRow": 104,
           "scanCount": 605,
           "paidByOrder": 26,
-          "followingUp": 9,
+          "followingUp": 0,
           "notInterested": 8,
-          "unclassifiedRemainder": 562,
+          "unclassifiedRemainder": 571,
           "paidAmount": 264893.99,
-          "otherConsumptionAmount": 24132
+          "otherConsumptionAmount": 23298
         },
         {
           "sourceProduct": "不一样系列盘点",
@@ -3532,7 +3592,7 @@
           "notInterested": 0,
           "unclassifiedRemainder": 165,
           "paidAmount": 0,
-          "otherConsumptionAmount": 59903
+          "otherConsumptionAmount": 60501
         },
         {
           "sourceProduct": "崇明金茂隐逸酒店年夜饭",
@@ -3583,9 +3643,9 @@
           "sourceRow": 130,
           "scanCount": 232,
           "paidByOrder": 9,
-          "followingUp": 3,
+          "followingUp": 0,
           "notInterested": 0,
-          "unclassifiedRemainder": 220,
+          "unclassifiedRemainder": 223,
           "paidAmount": 96175,
           "otherConsumptionAmount": 6990
         },
@@ -3604,10 +3664,10 @@
     },
     "otherConsumption": {
       "schemaVersion": 1,
-      "amount": 768454.61,
-      "summaryAmount": 768454.61,
+      "amount": 767435.61,
+      "summaryAmount": 767435.61,
       "blankSummaryBatches": 0,
-      "orderCount": 753,
+      "orderCount": 763,
       "categories": [
         {
           "key": "travel",
@@ -3618,14 +3678,14 @@
         {
           "key": "hotel",
           "label": "酒店",
-          "amount": 150628,
-          "orderCount": 202
+          "amount": 152589,
+          "orderCount": 205
         },
         {
           "key": "dining",
           "label": "团餐",
-          "amount": 120873.6,
-          "orderCount": 463
+          "amount": 117893.6,
+          "orderCount": 470
         },
         {
           "key": "commerce",
@@ -3642,823 +3702,32 @@
       ],
       "products": [
         {
-          "name": "新加坡+马来西亚（兰卡威+槟城+吉隆坡）8日游丨纯玩无购物",
-          "rawCategory": "出境",
-          "category": "travel",
-          "amount": 127743,
-          "orderCount": 11
-        },
-        {
-          "name": "【年夜饭】上海中星雅高铂尔曼大酒店（高级房2晚+自助早餐2顿+年夜饭+年初一自助晚餐）",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 0,
+          "name": "上海前滩31雅辰酒店-海鲜午市自助餐（超值）",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 390,
           "orderCount": 2
         },
         {
-          "name": "上海崇明金茂隐逸酒店",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 3
+          "name": "全聚德（3店通用）· · 4人聚会套餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 1192,
+          "orderCount": 4
         },
         {
-          "name": "特价| 乌镇黄金水岸度假4日游 |包吃包住",
-          "rawCategory": "短线",
-          "category": "travel",
-          "amount": 3167,
+          "name": "上海桃浦雅辰悦居酒店-尊享4人西餐+4人自助下午茶",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 0,
           "orderCount": 5
         },
         {
-          "name": "东方明珠电视塔+午餐+乘船游览浦江",
-          "rawCategory": "短线",
-          "category": "travel",
-          "amount": 5060,
-          "orderCount": 12
-        },
-        {
-          "name": "特价 | 马来西亚+新加坡7日游 | 纯玩无购物",
-          "rawCategory": "出境",
-          "category": "travel",
-          "amount": 47992,
-          "orderCount": 4
-        },
-        {
-          "name": "苏州金鸡湖凯宾斯基大酒店",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 0,
+          "name": "上海昆仑华亭宾馆·单人自助下午茶",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 616,
           "orderCount": 3
-        },
-        {
-          "name": "苏州太湖假日酒店直播专用",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 3
-        },
-        {
-          "name": "杭州黄龙饭店",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 3189,
-          "orderCount": 3
-        },
-        {
-          "name": "意大利一地深度+西西里岛16日游丨纯玩无购物",
-          "rawCategory": "出境",
-          "category": "travel",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "3天2晚（含2早2正）丨湖州慧心谷绿奢度假村",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 2196,
-          "orderCount": 3
-        },
-        {
-          "name": "主题游 | 分餐制 | 不一样的黄山5天4晚",
-          "rawCategory": "主题游",
-          "category": "travel",
-          "amount": 40290,
-          "orderCount": 3
-        },
-        {
-          "name": "苏州东山宾馆3天2晚套餐（含2早2正）",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 1198,
-          "orderCount": 7
-        },
-        {
-          "name": "3天2晚（含2早2正）丨桐庐海博大酒店",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "濮院梅尚度假酒店3天2晚套餐（含2早2正）",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 7192,
-          "orderCount": 4
-        },
-        {
-          "name": "港珠澳、深圳、惠州双飞6日美食之旅丨纯玩无购物",
-          "rawCategory": "长线",
-          "category": "travel",
-          "amount": 8398,
-          "orderCount": 2
-        },
-        {
-          "name": "苏州知音温德姆至尊酒店直播专用（双十一）",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 898,
-          "orderCount": 5
-        },
-        {
-          "name": "3天2晚（含2早2正）丨浦江仙华檀宫国际度假酒店",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 2694,
-          "orderCount": 2
-        },
-        {
-          "name": "苏州树山书香世家温泉酒店3天2晚套餐（含2早2正）",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 2
-        },
-        {
-          "name": "【新春套餐】苏州树山书香世家温泉酒店3天2晚套餐（含2早2正）",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "上海虹桥宾馆（郁锦香）",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 9
-        },
-        {
-          "name": "苏州湾华邑温泉度假酒店",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 2
-        },
-        {
-          "name": "嘉兴浦龙酒店(湘家荡店)",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 14932,
-          "orderCount": 9
-        },
-        {
-          "name": "苏州万豪酒店",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 1316,
-          "orderCount": 2
-        },
-        {
-          "name": "嘉兴月河客栈",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 2394,
-          "orderCount": 6
-        },
-        {
-          "name": "3天2晚（含2早2正）丨缙云辰舜开元名都酒店",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "2天1晚（含1早1正）|上海龙柏饭店",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 1794,
-          "orderCount": 10
-        },
-        {
-          "name": "【年夜饭】拈花湾波罗蜜多酒店（景观房2晚+自助早餐2顿+年夜饭+年初一自助晚餐）",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 15588,
-          "orderCount": 1
-        },
-        {
-          "name": "【预付款】清远、肇庆美食动卧7日游丨纯玩无购物",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 0,
-          "orderCount": 3
-        },
-        {
-          "name": "上海新锦江大酒店（41楼蓝天旋转餐厅）·双人精选套餐/4人豪华套餐/4人下午茶套餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 0,
-          "orderCount": 4
-        },
-        {
-          "name": "湖州南太湖雅高诺富特酒店",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 3
-        },
-        {
-          "name": "上海静安雅高铂尔曼酒店",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 2
-        },
-        {
-          "name": "越南全景7日游丨纯玩无购物",
-          "rawCategory": "出境",
-          "category": "travel",
-          "amount": 11198,
-          "orderCount": 1
-        },
-        {
-          "name": "【年夜饭】上海松江凯悦酒店（城景房1晚+1顿早餐+1顿年夜饭）",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "江西婺女洲、三清山、葛仙村 、望仙谷双高6日丨纯玩无购物",
-          "rawCategory": "长线",
-          "category": "travel",
-          "amount": 10697,
-          "orderCount": 1
-        },
-        {
-          "name": "上海松江凯悦酒店",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 4
-        },
-        {
-          "name": "美国旧金山+夏威夷跳岛20日游 | 纯玩无购物",
-          "rawCategory": "出境",
-          "category": "travel",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "宣城落羽红杉·月亮湾3日游丨纯玩无购物",
-          "rawCategory": "短线",
-          "category": "travel",
-          "amount": 3196,
-          "orderCount": 1
-        },
-        {
-          "name": "2天1晚（含1早1正）|上海西郊宾馆直播专用",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 14
-        },
-        {
-          "name": "【年夜饭】濮院古镇濮侍郎酒店（酒店住宿2晚+自助早餐2顿+年夜饭+年初一晚餐）",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 12342,
-          "orderCount": 1
-        },
-        {
-          "name": "【年夜饭】上海静安雅高铂尔曼酒店",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "【年夜饭】上海佘山世茂洲际酒店(世茂深坑酒店)(豪华房石榴石主题1晚+1顿早餐+1顿年夜饭)",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "上海佘山世茂洲际酒店(世茂深坑酒店)",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 2
-        },
-        {
-          "name": "4天3晚（含3早3正）丨湖州慧心谷绿奢度假村",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 2
-        },
-        {
-          "name": "2天1晚 （含1早2正）| 崇明由由世御别墅酒店直播专属",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 3
-        },
-        {
-          "name": "苏州国际会议酒店3天2晚套餐（专享）",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 3
-        },
-        {
-          "name": "【年夜饭】苏州金鸡湖凯宾斯基大酒店（豪华高尔夫房1晚+自助早餐1顿+年夜饭）",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "广西北海、防城港双飞5日游（2晚连住水屋）丨纯玩无购物",
-          "rawCategory": "长线",
-          "category": "travel",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "出境丨美国个人签证 含EVUS 不含加急费（君威）",
-          "rawCategory": "出境",
-          "category": "travel",
-          "amount": 4173,
-          "orderCount": 1
-        },
-        {
-          "name": "【新春套餐】上海龙柏饭店（标准房1晚+1顿早餐+1顿年夜饭）",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 2
-        },
-        {
-          "name": "上海国际饭店",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 1996,
-          "orderCount": 9
-        },
-        {
-          "name": "【年夜饭】 南京丽笙精选度假酒店（高级园景精选房2晚+2顿早餐+1顿年夜饭+1顿自助晚餐）",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 12990,
-          "orderCount": 1
-        },
-        {
-          "name": "8.8元+1688元小青龙聚会套餐-12人包房-壹天聚乐部上海四店通用（MFW）",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "3天2晚（含2早2正）丨苏州阳澄半岛英迪格酒店",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 1298,
-          "orderCount": 3
-        },
-        {
-          "name": "马来西亚全景深度9日游丨纯玩无购物",
-          "rawCategory": "出境",
-          "category": "travel",
-          "amount": 47996,
-          "orderCount": 5
-        },
-        {
-          "name": "3天2晚（含2早2正1简餐）| 上海东方绿舟度假酒店（花园酒店）",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 3
-        },
-        {
-          "name": "3天2晚（含2早2正）| 余姚四明湖开元名都度假酒店",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 798,
-          "orderCount": 1
-        },
-        {
-          "name": "【新春套餐】嘉兴万豪酒店（豪华房/景观房1晚+自助早餐1顿+1顿新春团圆饭）",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 3
-        },
-        {
-          "name": "主题游 | 分餐制 | 不一样的厦门5天4晚",
-          "rawCategory": "主题游",
-          "category": "travel",
-          "amount": 8598,
-          "orderCount": 1
-        },
-        {
-          "name": "南京紫金山庄",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 2200,
-          "orderCount": 2
-        },
-        {
-          "name": "主题游 | 分餐制 | 不一样的漳州+金门7天6晚",
-          "rawCategory": "主题游",
-          "category": "travel",
-          "amount": 23983,
-          "orderCount": 7
-        },
-        {
-          "name": "4天3晚（含3早3正）| 武义唐风温泉度假村 （温泉季含3早7正+每日自助下午茶）",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 5440,
-          "orderCount": 1
-        },
-        {
-          "name": "8.8元+1688元黄金雪蟹炒年糕12人包房-壹天聚乐部上海四店通用聚会套餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 1696.8,
-          "orderCount": 1
-        },
-        {
-          "name": "【年夜饭】上海东方绿舟度假酒店（花园酒店）（1晚/2晚）",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "3天2晚（含2早2正）丨绍兴丁香花园酒店",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "5天4晚+含4早9正（5顿午市简餐+4顿晚市桌餐）丨绍兴丁香花园酒店",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 2
-        },
-        {
-          "name": "扬州皇冠假日酒店直播专用",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 4
-        },
-        {
-          "name": "【朱桢专属】【享帝王蟹/小青龙二选一】【周末、节假日不加价】（12人包房）上海四店通用壹天聚乐部",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 1688,
-          "orderCount": 4
-        },
-        {
-          "name": "【私域】上海龙柏饭店（房券秒杀）",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "【私域】崇明由由世御别墅酒店",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 1168,
-          "orderCount": 1
-        },
-        {
-          "name": "爱达地中海号丨沙巴-文莱-长滩-厦门11日游丨纯玩无购物",
-          "rawCategory": "出境游轮",
-          "category": "travel",
-          "amount": 41995,
-          "orderCount": 2
-        },
-        {
-          "name": "【年夜饭】上海东锦江希尔顿逸林酒店（标准房1晚+自助早餐1顿+年夜饭）",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 6990,
-          "orderCount": 1
-        },
-        {
-          "name": "【年夜饭】上海虹桥绿地铂瑞酒店（超级高级房2晚+自助早餐两顿+年三十自助晚餐+年初一自助晚餐）",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 6594,
-          "orderCount": 1
-        },
-        {
-          "name": "上海1号私藏菜·6人自选品质套餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 1197,
-          "orderCount": 9
-        },
-        {
-          "name": "静安昆仑大酒店·周末双人午市/周末双人晚市/花漾金秋双人下午茶",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 0,
-          "orderCount": 9
-        },
-        {
-          "name": "上海新锦江大酒店·赛美蓉精选西冷牛排4人西餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 1552,
-          "orderCount": 9
-        },
-        {
-          "name": "大江户温泉物语·浴资+寿喜锅套餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 198,
-          "orderCount": 2
-        },
-        {
-          "name": "常熟虞山诺富特酒店",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 998,
-          "orderCount": 2
-        },
-        {
-          "name": "3天2晚（含2早2正）| 诸暨希尔顿酒店",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 3
-        },
-        {
-          "name": "4天3晚（含3早3正）丨安吉梦山水奢逸度假酒店",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "[年夜饭]上海外高桥喜来登酒店(豪华房1晚+自助早餐1顿+年夜饭）（含3间房）",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 4999,
-          "orderCount": 1
-        },
-        {
-          "name": "2天1晚 上海世博滨江大酒店城景房+自助早餐+自助午餐+申园门票（周末升级自助晚餐）",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 878,
-          "orderCount": 4
-        },
-        {
-          "name": "澳门4天3晚丨机票+澳门索菲特酒店",
-          "rawCategory": "出境",
-          "category": "travel",
-          "amount": 16790,
-          "orderCount": 2
-        },
-        {
-          "name": "【年夜饭】上海银星皇冠假日酒店（高级房/电影主题房2晚+自助早餐2顿+年夜饭+年初一自助晚餐）（6人起订）",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 7710,
-          "orderCount": 2
-        },
-        {
-          "name": "壹天聚乐部- 上海亚新店（时光主题馆）",
-          "rawCategory": "壹日聚",
-          "category": "dining",
-          "amount": 1688,
-          "orderCount": 1
-        },
-        {
-          "name": "上海东锦江希尔顿逸林酒店",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 4
-        },
-        {
-          "name": "2天1晚（含1早1正）|上海东郊宾馆",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "特价丨九寨沟、剑门关双飞6日游（九寨沟五钻酒店）丨纯玩无购物",
-          "rawCategory": "长线",
-          "category": "travel",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "南京黄埔大酒店",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "【年夜饭】南京黄埔大酒店（特色标准间/豪华大床房2晚+自助早餐2顿+年夜饭+年初一晚餐）",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "壹天聚乐部-上海世博店（世界之窗主题馆）",
-          "rawCategory": "壹日聚",
-          "category": "dining",
-          "amount": 1988,
-          "orderCount": 1
-        },
-        {
-          "name": "3天2晚（含2早2正）丨君澜桐庐宾馆",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 998,
-          "orderCount": 1
-        },
-        {
-          "name": "上海伊敦康得思酒店(吴淞口邮轮港店)",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "嘉兴万豪酒店",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 2
-        },
-        {
-          "name": "【年夜饭】溧阳水西·天目湖酒店（荷风高级房2晚+2顿早餐+1顿年夜饭+1顿年初一晚餐）",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 3594,
-          "orderCount": 1
-        },
-        {
-          "name": "主题游 | 分餐制 | 不一样的武夷山5天4晚",
-          "rawCategory": "主题游",
-          "category": "travel",
-          "amount": 8344,
-          "orderCount": 2
-        },
-        {
-          "name": "温州秋游·文成百丈漈美食高铁5日游 | 纯玩无购物",
-          "rawCategory": "短线",
-          "category": "travel",
-          "amount": 2570,
-          "orderCount": 1
-        },
-        {
-          "name": "3天2晚套餐丨湖州西塞臻悦度假酒店",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 5388,
-          "orderCount": 1
-        },
-        {
-          "name": "主题游 | 分餐制 | 不一样的广州5天4晚",
-          "rawCategory": "主题游",
-          "category": "travel",
-          "amount": 9998,
-          "orderCount": 1
-        },
-        {
-          "name": "【年夜饭】绍兴世茂皇冠假日酒店（城景高级房2晚+自助早餐2顿+年夜饭+年初一自助晚餐）",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 4094,
-          "orderCount": 1
-        },
-        {
-          "name": "上海1号私藏菜·波龙松叶蟹包房宴请十人自选套餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 0,
-          "orderCount": 2
-        },
-        {
-          "name": "上海威斯汀大饭店·午餐自助/晚餐自助/特惠双人餐（直播价叁）",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 178,
-          "orderCount": 2
-        },
-        {
-          "name": "燕云楼4人/6人/10人大厅套餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 0,
-          "orderCount": 2
-        },
-        {
-          "name": "东琮上海点心（衡山店）单人午市自助/梧桐茶境双人下午茶/一茶三喝单人下午茶",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 1080,
-          "orderCount": 10
-        },
-        {
-          "name": "上海凯宾斯基大酒店·新鲜活波龙4人套餐/鲜活海鲜自选6人套餐/8人包房宴请套餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 2196,
-          "orderCount": 9
-        },
-        {
-          "name": "上海龙之梦万丽酒店·59楼云端聚叙高空景观中式10人套餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 1088,
-          "orderCount": 7
-        },
-        {
-          "name": "濮院濮锦大酒店3天2晚套餐（含2早2正）",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 1988,
-          "orderCount": 1
-        },
-        {
-          "name": "南极磷虾油",
-          "rawCategory": "商品",
-          "category": "commerce",
-          "amount": 98,
-          "orderCount": 1
-        },
-        {
-          "name": "特价丨桂林、阳朔、柳州双飞6日游丨纯玩无购物",
-          "rawCategory": "长线",
-          "category": "travel",
-          "amount": 6048,
-          "orderCount": 1
-        },
-        {
-          "name": "霞浦太姥山、下尾岛、海鲜美食高铁5日游丨纯玩无购物",
-          "rawCategory": "短线",
-          "category": "travel",
-          "amount": 4050,
-          "orderCount": 2
-        },
-        {
-          "name": "澳门4天3晚丨机票+澳门威尼斯人酒店",
-          "rawCategory": "出境",
-          "category": "travel",
-          "amount": 6179,
-          "orderCount": 1
-        },
-        {
-          "name": "泉州、漳州、金门高动6日游",
-          "rawCategory": "长线",
-          "category": "travel",
-          "amount": 6798,
-          "orderCount": 1
-        },
-        {
-          "name": "3天2晚（含2早2正）丨杭州青山湖美爵酒店",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 1996,
-          "orderCount": 2
-        },
-        {
-          "name": "窑湖小镇·窑厂度假酒店3日丨纯玩无购物",
-          "rawCategory": "短线",
-          "category": "travel",
-          "amount": 1398,
-          "orderCount": 1
-        },
-        {
-          "name": "3天2晚（含2早2正）丨杭州新安江雅高瑞享酒店",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "上海东锦江希尔顿大酒店·蟹天蟹地4人套餐+4人自助下午茶",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 0,
-          "orderCount": 8
-        },
-        {
-          "name": "外滩新亚大酒店- 食憶新亜-亜粤集-双人下午茶",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 552,
-          "orderCount": 7
         },
         {
           "name": "上海中星铂尔曼大酒店·四人刺身波龙套餐+四人行政酒廊天际下午茶",
@@ -4468,25 +3737,18 @@
           "orderCount": 3
         },
         {
-          "name": "上海环球港凯悦酒店·45楼享悦中餐厅/47楼天际餐吧自助下午茶",
+          "name": "上海锦江都城达华宾馆-老上海精选下午茶（双人）",
           "rawCategory": "聚会餐",
           "category": "dining",
-          "amount": 899,
-          "orderCount": 12
+          "amount": 792,
+          "orderCount": 20
         },
         {
-          "name": "上海前滩31雅辰酒店-海鲜午市自助餐（超值）",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 390,
-          "orderCount": 2
-        },
-        {
-          "name": "上海桃浦雅辰悦居酒店-尊享4人西餐+4人自助下午茶",
+          "name": "上海东锦江希尔顿大酒店·蟹天蟹地4人套餐+4人自助下午茶",
           "rawCategory": "聚会餐",
           "category": "dining",
           "amount": 0,
-          "orderCount": 5
+          "orderCount": 8
         },
         {
           "name": "上海虹桥宾馆·大闸蟹烧烤自助晚餐",
@@ -4503,6 +3765,20 @@
           "orderCount": 15
         },
         {
+          "name": "【预付款】清远、肇庆美食动卧7日游丨纯玩无购物",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 0,
+          "orderCount": 3
+        },
+        {
+          "name": "上海新锦江大酒店（41楼蓝天旋转餐厅）·双人精选套餐/4人豪华套餐/4人下午茶套餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 0,
+          "orderCount": 4
+        },
+        {
           "name": "【私域】上海桃浦雅辰悦居酒店-尊享4人西餐+4人自助下午茶",
           "rawCategory": "聚会餐",
           "category": "dining",
@@ -4510,39 +3786,11 @@
           "orderCount": 1
         },
         {
-          "name": "上海奥林匹克俱乐部丽笙酒店·周末自助午餐",
+          "name": "上海1号私藏菜·6人自选品质套餐",
           "rawCategory": "聚会餐",
           "category": "dining",
-          "amount": 476,
-          "orderCount": 3
-        },
-        {
-          "name": "上海苏宁宝丽嘉酒店·Cafe Bellagio午市半自助",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "浦东喜来登由由大酒店·4人餐/6人餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 2242,
+          "amount": 1197,
           "orderCount": 9
-        },
-        {
-          "name": "上海世博洲际酒店·4人餐/6人餐/10人餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 888,
-          "orderCount": 2
-        },
-        {
-          "name": "【私域】静安昆仑大酒店·周末双人午市/花漾金秋双人下午茶",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 135,
-          "orderCount": 1
         },
         {
           "name": "上海锦江汤臣洲际大酒店·景观包房八人|景观包房十人",
@@ -4552,81 +3800,25 @@
           "orderCount": 9
         },
         {
-          "name": "【私域】上海昆仑华亭宾馆·单人自助下午茶",
+          "name": "燕云楼4人/6人/10人大厅套餐",
           "rawCategory": "聚会餐",
           "category": "dining",
-          "amount": 258,
-          "orderCount": 1
-        },
-        {
-          "name": "苏浙汇·精选4人套餐/招牌鲥鱼6人套餐/包房宴请10人套餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 1988,
-          "orderCount": 5
-        },
-        {
-          "name": "全聚德（3店通用）· · 4人聚会套餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 1192,
-          "orderCount": 4
-        },
-        {
-          "name": "上海昆仑华亭宾馆·单人自助下午茶",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 616,
-          "orderCount": 3
-        },
-        {
-          "name": "上海衡山北郊宾馆",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
           "amount": 0,
-          "orderCount": 3
+          "orderCount": 2
         },
         {
-          "name": "江西庐山南昌滕王阁双高5日游丨纯玩无购物",
-          "rawCategory": "长线",
-          "category": "travel",
+          "name": "上海环球港凯悦酒店·45楼享悦中餐厅/47楼天际餐吧自助下午茶",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 899,
+          "orderCount": 12
+        },
+        {
+          "name": "静安昆仑大酒店·周末双人午市/周末双人晚市/花漾金秋双人下午茶",
+          "rawCategory": "聚会餐",
+          "category": "dining",
           "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "盐官潮乐之城1日游丨纯玩无购物",
-          "rawCategory": "短线",
-          "category": "travel",
-          "amount": 118.01,
-          "orderCount": 1
-        },
-        {
-          "name": "上海锦江都城达华宾馆-老上海精选下午茶（双人）",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 792,
-          "orderCount": 20
-        },
-        {
-          "name": "上海虹桥宾馆·江南园景中式套餐（4人）（6人）（8人）（10人）",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 1196,
-          "orderCount": 10
-        },
-        {
-          "name": "金茂悦泰环球美食餐厅（金茂旗舰店）·精选4人套餐/鲜活长脚蟹6人套餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 6174,
-          "orderCount": 14
-        },
-        {
-          "name": "上海凯宾斯基大酒店·元素西餐厅大闸蟹自助餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 376,
-          "orderCount": 1
+          "orderCount": 9
         },
         {
           "name": "上海海神诺富特大酒店- （50层高空景观-旋转餐厅）四人小青龙套餐",
@@ -4643,6 +3835,27 @@
           "orderCount": 5
         },
         {
+          "name": "金茂悦泰环球美食餐厅（金茂旗舰店）·帝王蟹宴请8人套餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 0,
+          "orderCount": 3
+        },
+        {
+          "name": "金茂悦泰环球美食餐厅（金茂旗舰店）·精选4人套餐/鲜活长脚蟹6人套餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 6174,
+          "orderCount": 14
+        },
+        {
+          "name": "浦东喜来登由由大酒店·4人餐/6人餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 2242,
+          "orderCount": 9
+        },
+        {
           "name": "中心二十二·海鲜餐厅（上海中心大厦旗舰店）鲜活波龙8人聚会套餐/鲜活帝王蟹十人宴请套餐",
           "rawCategory": "聚会餐",
           "category": "dining",
@@ -4657,66 +3870,143 @@
           "orderCount": 7
         },
         {
-          "name": "上海奥林匹克俱乐部丽笙酒店·主厨精选4人餐/鲜活波龙6人餐",
+          "name": "上海奥林匹克俱乐部丽笙酒店·周末自助午餐",
           "rawCategory": "聚会餐",
           "category": "dining",
-          "amount": 1684,
+          "amount": 476,
+          "orderCount": 3
+        },
+        {
+          "name": "东琮上海点心（衡山店）单人午市自助/梧桐茶境双人下午茶/一茶三喝单人下午茶",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 1080,
+          "orderCount": 10
+        },
+        {
+          "name": "上海新锦江大酒店·赛美蓉精选西冷牛排4人西餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 1552,
+          "orderCount": 9
+        },
+        {
+          "name": "苏浙汇·精选4人套餐/招牌鲥鱼6人套餐/包房宴请10人套餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 1988,
           "orderCount": 5
         },
         {
-          "name": "上海东锦江希尔顿大酒店·中港式点心畅享",
+          "name": "上海世博洲际酒店·4人餐/6人餐/10人餐",
           "rawCategory": "聚会餐",
           "category": "dining",
-          "amount": 216,
-          "orderCount": 5
+          "amount": 888,
+          "orderCount": 2
         },
         {
-          "name": "【福利秒杀专属】上海静安洲际酒店双人晚自助",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 238,
-          "orderCount": 1
-        },
-        {
-          "name": "中心二十二·海鲜餐厅（上海中心大厦旗舰店）鲜活面包蟹4人套餐/鲜活松叶蟹6人套餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 1824,
-          "orderCount": 4
-        },
-        {
-          "name": "上海锦江饭店·锦懋4人餐/锦懋6人餐/锦懋10人餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 2088,
-          "orderCount": 6
-        },
-        {
-          "name": "金茂悦泰环球美食餐厅（金茂旗舰店）·帝王蟹宴请8人套餐",
+          "name": "上海昆仑华亭宾馆·2人中餐/4人中餐",
           "rawCategory": "聚会餐",
           "category": "dining",
           "amount": 0,
           "orderCount": 3
         },
         {
-          "name": "爱达魔都号丨上海-济州-釜山-上海5日游",
-          "rawCategory": "出境游轮",
-          "category": "travel",
-          "amount": 4198,
-          "orderCount": 1
-        },
-        {
-          "name": "河南安阳、太行大峡谷卧高7日游丨纯玩无购物（5晚连住）",
-          "rawCategory": "长线",
-          "category": "travel",
-          "amount": 7198,
-          "orderCount": 1
-        },
-        {
-          "name": "上海南新雅皇冠假日酒店·潮粤4人套餐/潮粤6人套餐/宴请10人套餐",
+          "name": "上海中心J酒店-弋酒廊三人行政礼遇欢乐时光(自助下午茶)（直播专享）",
           "rawCategory": "聚会餐",
           "category": "dining",
-          "amount": 1486,
+          "amount": 1332,
+          "orderCount": 5
+        },
+        {
+          "name": "【福利秒杀专属】上海佘山世茂洲际酒店·双人晚市自助（深坑酒店）【福利专享】",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 489,
+          "orderCount": 1
+        },
+        {
+          "name": "上海凯宾斯基大酒店·新鲜活波龙4人套餐/鲜活海鲜自选6人套餐/8人包房宴请套餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 2196,
+          "orderCount": 9
+        },
+        {
+          "name": "【年夜饭】浦东喜来登由由大酒店·10人圆桌年夜饭/双人自助年夜饭",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "【私域】上海昆仑华亭宾馆·单人自助下午茶",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 258,
+          "orderCount": 1
+        },
+        {
+          "name": "上海威斯汀大饭店·午餐自助/晚餐自助/特惠双人餐（直播价叁）",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 178,
+          "orderCount": 2
+        },
+        {
+          "name": "上海虹桥宾馆·江南园景中式套餐（4人）（6人）（8人）（10人）",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 1196,
+          "orderCount": 10
+        },
+        {
+          "name": "上海中心J酒店-101自助晚餐（直播专享）",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "上海中心J酒店-午市单人定食套餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 752,
+          "orderCount": 3
+        },
+        {
+          "name": "上海龙之梦万丽酒店·59楼云端聚叙高空景观中式10人套餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 1088,
+          "orderCount": 7
+        },
+        {
+          "name": "上海兴国宾馆·秋季北美洲自助午餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 326,
+          "orderCount": 1
+        },
+        {
+          "name": "上海绿发JW万豪侯爵酒店·小青龙畅吃自助餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 398,
+          "orderCount": 2
+        },
+        {
+          "name": "上海1号私藏菜·波龙松叶蟹包房宴请十人自选套餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 0,
+          "orderCount": 2
+        },
+        {
+          "name": "外滩新亚大酒店- 食憶新亜-亜粤集-双人下午茶",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 552,
           "orderCount": 7
         },
         {
@@ -4734,6 +4024,13 @@
           "orderCount": 3
         },
         {
+          "name": "上海东锦江希尔顿大酒店·中港式点心畅享",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 216,
+          "orderCount": 5
+        },
+        {
           "name": "浦东喜来登由由大酒店·10人餐",
           "rawCategory": "聚会餐",
           "category": "dining",
@@ -4741,102 +4038,74 @@
           "orderCount": 1
         },
         {
-          "name": "【私域】宏安瑞士大酒店·冬季盛宴海陆3人6人餐",
+          "name": "上海苏宁宝丽嘉酒店·Cafe Bellagio午市半自助",
           "rawCategory": "聚会餐",
           "category": "dining",
-          "amount": 223,
+          "amount": 0,
           "orderCount": 1
         },
         {
-          "name": "上海静安洲际酒店·中式双人下午茶套餐",
+          "name": "上海桃浦雅辰悦居酒店-港式经典下午茶自助",
           "rawCategory": "聚会餐",
           "category": "dining",
-          "amount": 828,
+          "amount": 206,
+          "orderCount": 2
+        },
+        {
+          "name": "上海建国宾馆·海鲜自助餐[外籍歌手驻唱]",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "醉辉皇·精选3人套餐/精选6人套餐/豪华宴请10人套餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 598,
+          "orderCount": 3
+        },
+        {
+          "name": "上海新锦江大酒店·1楼赛美蓉周三至周四单人午市自助",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "上海环球港凯悦酒店·大闸蟹畅吃自助-单人工作日/单人全周通用/双人工作日/双人全周通用",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 387,
+          "orderCount": 1
+        },
+        {
+          "name": "上海南新雅皇冠假日酒店·潮粤4人套餐/潮粤6人套餐/宴请10人套餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 1486,
           "orderCount": 7
         },
         {
-          "name": "盛鸿楼宴请波龙十人套餐（新）",
+          "name": "上海桃浦雅辰悦居酒店-尊享小青龙4人西餐+4人自助下午茶",
           "rawCategory": "聚会餐",
           "category": "dining",
-          "amount": 1776,
-          "orderCount": 5
-        },
-        {
-          "name": "东湖家宴·上海西郊宾馆19号楼·六人午市中式套餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 2176,
+          "amount": 0,
           "orderCount": 3
         },
         {
-          "name": "上海静安洲际酒店·午市自助餐（直播）",
+          "name": "上海锦江饭店·锦懋4人餐/锦懋6人餐/锦懋10人餐",
           "rawCategory": "聚会餐",
           "category": "dining",
-          "amount": 714,
-          "orderCount": 4
-        },
-        {
-          "name": "上海天鹅宾馆-四人中餐+四人下午茶",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 798,
+          "amount": 2088,
           "orderCount": 6
         },
         {
-          "name": "上海中心J酒店-弋酒廊三人行政礼遇欢乐时光(自助下午茶)（直播专享）",
+          "name": "上海奥林匹克俱乐部丽笙酒店·主厨精选4人餐/鲜活波龙6人餐",
           "rawCategory": "聚会餐",
           "category": "dining",
-          "amount": 1332,
+          "amount": 1684,
           "orderCount": 5
-        },
-        {
-          "name": "上海昆仑华亭宾馆·2人中餐/4人中餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 0,
-          "orderCount": 3
-        },
-        {
-          "name": "【福利秒杀专属】上海佘山世茂洲际酒店·双人晚市自助（深坑酒店）【福利专享】",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 489,
-          "orderCount": 1
-        },
-        {
-          "name": "版纳、普洱、景迈山双飞7日游丨纯玩无购物",
-          "rawCategory": "长线",
-          "category": "travel",
-          "amount": 8196,
-          "orderCount": 1
-        },
-        {
-          "name": "上海中心J酒店-101自助晚餐（直播专享）",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "上海中心J酒店-午市单人定食套餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 752,
-          "orderCount": 3
-        },
-        {
-          "name": "上海兴国宾馆·秋季北美洲自助午餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 326,
-          "orderCount": 1
-        },
-        {
-          "name": "上海绿发JW万豪侯爵酒店·小青龙畅吃自助餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 398,
-          "orderCount": 2
         },
         {
           "name": "上海世博洲际酒店·6人年夜饭/10人年夜饭",
@@ -4844,6 +4113,13 @@
           "category": "dining",
           "amount": 0,
           "orderCount": 1
+        },
+        {
+          "name": "中心二十二·海鲜餐厅（上海中心大厦旗舰店）鲜活面包蟹4人套餐/鲜活松叶蟹6人套餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 1824,
+          "orderCount": 4
         },
         {
           "name": "海仑宾馆3楼-東淓·蘇宴·帝王蟹豪华餐·4人/6人/8人",
@@ -4867,38 +4143,10 @@
           "orderCount": 2
         },
         {
-          "name": "玺粤轩（南京西路店）精选鲜活波龙6人套餐",
+          "name": "【私域】静安昆仑大酒店·周末双人午市/花漾金秋双人下午茶",
           "rawCategory": "聚会餐",
           "category": "dining",
-          "amount": 1396,
-          "orderCount": 6
-        },
-        {
-          "name": "上海锦江饭店·4人西式套餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 3493,
-          "orderCount": 7
-        },
-        {
-          "name": "梅龙镇酒家（南京西路总店）4人套餐/十人包房宴请套餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 1494,
-          "orderCount": 3
-        },
-        {
-          "name": "醉辉皇·精选3人套餐/精选6人套餐/豪华宴请10人套餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 598,
-          "orderCount": 3
-        },
-        {
-          "name": "上海世博逸衡酒店·单人午市自助+单人自助下午茶（可拆分使用）",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 0,
+          "amount": 135,
           "orderCount": 1
         },
         {
@@ -4909,220 +4157,17 @@
           "orderCount": 5
         },
         {
-          "name": "【年夜饭】浦东喜来登由由大酒店·10人圆桌年夜饭/双人自助年夜饭",
+          "name": "上海静安洲际酒店·中式双人下午茶套餐",
           "rawCategory": "聚会餐",
           "category": "dining",
-          "amount": 0,
-          "orderCount": 1
+          "amount": 828,
+          "orderCount": 7
         },
         {
-          "name": "上海桃浦雅辰悦居酒店-港式经典下午茶自助",
+          "name": "上海外高桥喜来登酒店·海鲜料理4人套餐+4人下午茶自助",
           "rawCategory": "聚会餐",
           "category": "dining",
-          "amount": 206,
-          "orderCount": 2
-        },
-        {
-          "name": "上海建国宾馆·海鲜自助餐[外籍歌手驻唱]",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "上海新锦江大酒店·1楼赛美蓉周三至周四单人午市自助",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "上海环球港凯悦酒店·大闸蟹畅吃自助-单人工作日/单人全周通用/双人工作日/双人全周通用",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 387,
-          "orderCount": 1
-        },
-        {
-          "name": "2天1晚 （1早1正）|上海银星皇冠假日酒店",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 2
-        },
-        {
-          "name": "丽水云和梯田、古堰画乡4日游丨纯玩无购物",
-          "rawCategory": "短线",
-          "category": "travel",
-          "amount": 2128,
-          "orderCount": 1
-        },
-        {
-          "name": "南京玄武饭店",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "上海国际旅游度假区富邑酒店（原上海浦东东郊逸扉酒店）",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 3
-        },
-        {
-          "name": "【年夜饭】上海光大国际大酒店（商务房1晚+自助早餐1顿+年夜饭）",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "【年夜饭】太湖龙之梦古镇大酒店",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 11880,
-          "orderCount": 1
-        },
-        {
-          "name": "上海桃浦雅辰悦居酒店-尊享小青龙4人西餐+4人自助下午茶",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 0,
-          "orderCount": 3
-        },
-        {
-          "name": "上海明天广场JW万豪酒店·周中午市自助餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 384,
-          "orderCount": 2
-        },
-        {
-          "name": "上海东方滨江大酒店（国际会议中心）单人午市/晚市自助",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 597,
-          "orderCount": 1
-        },
-        {
-          "name": "金米箩大酒店（虹口总店）帝王蟹6人大厅套餐\\帝王蟹10人大厅套餐\\帝王蟹10人工作日包厢套餐\\帝王蟹十人通用包厢套餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 0,
-          "orderCount": 3
-        },
-        {
-          "name": "上海静安洲际酒店·5楼翠庭中餐厅·鲜活小青龙6人套餐/鲜活波龙8人套餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 2994,
-          "orderCount": 4
-        },
-        {
-          "name": "上海新锦江大酒店·4楼宴会厅·五福临门新春6人套餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 0,
-          "orderCount": 2
-        },
-        {
-          "name": "上海兴国宾馆·主楼·泰芬吧·自助下午茶",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 594,
-          "orderCount": 3
-        },
-        {
-          "name": "上海东锦江希尔顿大酒店·双人午市自助+双人自助下午茶",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 598,
-          "orderCount": 2
-        },
-        {
-          "name": "越南全景7日游丨纯玩无购物（河内进胡志明出）",
-          "rawCategory": "出境",
-          "category": "travel",
-          "amount": 10598,
-          "orderCount": 1
-        },
-        {
-          "name": "濮院时尚古镇1日游丨纯玩无购物",
-          "rawCategory": "短线",
-          "category": "travel",
-          "amount": 236,
-          "orderCount": 1
-        },
-        {
-          "name": "3天2晚（含2早2正）丨安吉梦山水奢逸度假酒店",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "年夜饭丨龙之梦太湖演艺城·钻石酒店3日",
-          "rawCategory": "短线",
-          "category": "travel",
-          "amount": 2798,
-          "orderCount": 1
-        },
-        {
-          "name": "上海滴水湖洲际酒店",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "【新春套餐】上海滴水湖洲际酒店  (豪华房1晚+1顿早餐+1顿新春年夜饭)",
-          "rawCategory": "上海酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "特价丨奉贤海湾森林公园·青溪古镇1日",
-          "rawCategory": "短线",
-          "category": "travel",
-          "amount": 74,
-          "orderCount": 1
-        },
-        {
-          "name": "宁波四明湖红杉·覆卮山3日游丨纯玩无购物",
-          "rawCategory": "短线",
-          "category": "travel",
-          "amount": 140,
-          "orderCount": 1
-        },
-        {
-          "name": "上海衡山路十二号华邑酒店·4人/10人年夜饭",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 1588,
-          "orderCount": 1
-        },
-        {
-          "name": "百合居酒屋·双人套餐/新春小青龙4人餐（春节可用）",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 834,
-          "orderCount": 2
-        },
-        {
-          "name": "3天2晚（含2早2正）丨湖州桃源TAOYUAN莫干山奢度假庄园酒店",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 0,
-          "orderCount": 1
-        },
-        {
-          "name": "4天3晚（含3早3正）丨湖州桃源TAOYUAN莫干山奢度假庄园酒店",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 0,
+          "amount": 398,
           "orderCount": 1
         },
         {
@@ -5161,6 +4206,13 @@
           "orderCount": 2
         },
         {
+          "name": "金米箩大酒店（虹口总店）帝王蟹6人大厅套餐\\帝王蟹10人大厅套餐\\帝王蟹10人工作日包厢套餐\\帝王蟹十人通用包厢套餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 0,
+          "orderCount": 3
+        },
+        {
           "name": "上海佘山世茂洲际酒店·午市自助/晚市自助（深坑酒店）",
           "rawCategory": "聚会餐",
           "category": "dining",
@@ -5168,18 +4220,130 @@
           "orderCount": 9
         },
         {
-          "name": "【私域】上海世博桐森酒店-江景自助午餐",
+          "name": "上海凯宾斯基大酒店·元素西餐厅大闸蟹自助餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 376,
+          "orderCount": 1
+        },
+        {
+          "name": "上海东方滨江大酒店（国际会议中心）单人午市/晚市自助",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 597,
+          "orderCount": 1
+        },
+        {
+          "name": "上海静安洲际酒店·5楼翠庭中餐厅·鲜活小青龙6人套餐/鲜活波龙8人套餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 2994,
+          "orderCount": 4
+        },
+        {
+          "name": "上海新锦江大酒店·4楼宴会厅·五福临门新春6人套餐",
           "rawCategory": "聚会餐",
           "category": "dining",
           "amount": 0,
+          "orderCount": 2
+        },
+        {
+          "name": "上海兴国宾馆·主楼·泰芬吧·自助下午茶",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 594,
           "orderCount": 3
         },
         {
-          "name": "【年夜饭】证大美爵酒店-双人自助年夜饭（加享高级客房1间含双早）/六人新春套餐(除夕可用)/十人新春套餐(除夕可用)",
+          "name": "上海东锦江希尔顿大酒店·双人午市自助+双人自助下午茶",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 598,
+          "orderCount": 2
+        },
+        {
+          "name": "【福利秒杀专属】上海静安洲际酒店双人晚自助",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 238,
+          "orderCount": 1
+        },
+        {
+          "name": "【私域】宏安瑞士大酒店·冬季盛宴海陆3人6人餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 223,
+          "orderCount": 1
+        },
+        {
+          "name": "七重天老上海餐厅·新春10人套餐",
           "rawCategory": "聚会餐",
           "category": "dining",
           "amount": 0,
+          "orderCount": 4
+        },
+        {
+          "name": "上海东湖宾馆·东湖厅·本帮经典4人/6人套餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 1766,
+          "orderCount": 2
+        },
+        {
+          "name": "上海天鹅宾馆-四人中餐+四人下午茶",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 798,
+          "orderCount": 6
+        },
+        {
+          "name": "上海南新雅皇冠假日酒店·午市自助餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 3588,
+          "orderCount": 11
+        },
+        {
+          "name": "上海建工浦江皇冠假日酒店·畅吃海陆鲜皇冠自助晚餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 0,
+          "orderCount": 2
+        },
+        {
+          "name": "东湖家宴·上海西郊宾馆19号楼·六人午市中式套餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 2176,
+          "orderCount": 3
+        },
+        {
+          "name": "盛鸿楼宴请波龙十人套餐（新）",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 1776,
+          "orderCount": 5
+        },
+        {
+          "name": "七重天老上海餐厅·聚会2-3人餐/4人餐/10人餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 0,
+          "orderCount": 2
+        },
+        {
+          "name": "上海明天广场JW万豪酒店·观景四人甄选/观景八人甄选",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 1588,
           "orderCount": 1
+        },
+        {
+          "name": "上海静安英迪格酒店·河畔餐厅单人午市自助餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 198,
+          "orderCount": 2
         },
         {
           "name": "上海锦江都城达华宾馆-福羊吉祥贺新年10人团圆宴",
@@ -5206,8 +4370,22 @@
           "name": "上海明天广场JW万豪酒店·午市点心畅享",
           "rawCategory": "聚会餐",
           "category": "dining",
-          "amount": 1112,
+          "amount": 278,
           "orderCount": 6
+        },
+        {
+          "name": "玺粤轩（南京西路店）精选鲜活波龙6人套餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 1396,
+          "orderCount": 6
+        },
+        {
+          "name": "梅龙镇酒家（南京西路总店）4人套餐/十人包房宴请套餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 1494,
+          "orderCount": 3
         },
         {
           "name": "上海五角场凯悦酒店·108行政自助餐（单人）",
@@ -5217,13 +4395,6 @@
           "orderCount": 4
         },
         {
-          "name": "上海静安英迪格酒店·河畔餐厅单人午市自助餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 198,
-          "orderCount": 2
-        },
-        {
           "name": "上海千禧海鸥大酒店-四人/六人/十人精选套餐",
           "rawCategory": "聚会餐",
           "category": "dining",
@@ -5231,116 +4402,25 @@
           "orderCount": 3
         },
         {
-          "name": "主题游 | 分餐制 | 不一样的福州5天4晚",
-          "rawCategory": "主题游",
-          "category": "travel",
-          "amount": 7398,
-          "orderCount": 1
-        },
-        {
-          "name": "湖州西塞臻悦度假酒店直播专享",
-          "rawCategory": "外地酒店",
-          "category": "hotel",
-          "amount": 898,
-          "orderCount": 1
-        },
-        {
-          "name": "上海建国宾馆·海鲜自助餐[外籍歌手驻唱]大促",
+          "name": "上海静安洲际酒店·午市自助餐（直播）",
           "rawCategory": "聚会餐",
           "category": "dining",
-          "amount": 348,
-          "orderCount": 1
-        },
-        {
-          "name": "七重天老上海餐厅·聚会2-3人餐/4人餐/10人餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 0,
-          "orderCount": 2
-        },
-        {
-          "name": "上海龙之梦万丽酒店·58楼高空美景-双人下午茶",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 108,
-          "orderCount": 1
-        },
-        {
-          "name": "上海南新雅皇冠假日酒店·午市自助餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 3588,
-          "orderCount": 11
-        },
-        {
-          "name": "小鹭鹭（889广场店）超值4人餐/包房8人餐/包房10人餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 398,
-          "orderCount": 1
-        },
-        {
-          "name": "七重天老上海餐厅·新春10人套餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 0,
+          "amount": 714,
           "orderCount": 4
         },
         {
-          "name": "上海东湖宾馆·东湖厅·本帮经典4人/6人套餐",
+          "name": "上海世博逸衡酒店·单人午市自助+单人自助下午茶（可拆分使用）",
           "rawCategory": "聚会餐",
           "category": "dining",
-          "amount": 1766,
-          "orderCount": 2
+          "amount": 0,
+          "orderCount": 1
         },
         {
-          "name": "上海明天广场JW万豪酒店·观景四人甄选/观景八人甄选",
+          "name": "上海衡山路十二号华邑酒店·4人/10人年夜饭",
           "rawCategory": "聚会餐",
           "category": "dining",
           "amount": 1588,
           "orderCount": 1
-        },
-        {
-          "name": "【秒杀】健美创研花香护手霜30g*10支  (味道随机）",
-          "rawCategory": "商品",
-          "category": "commerce",
-          "amount": 5,
-          "orderCount": 1
-        },
-        {
-          "name": "【私域】醉辉皇·精选3人套餐/精选6人套餐/豪华宴请10人套餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 291,
-          "orderCount": 1
-        },
-        {
-          "name": "浦东嘉里大酒店·单人自助餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 376,
-          "orderCount": 1
-        },
-        {
-          "name": "浦东喜来登由由大酒店·4人餐/6人餐/10人餐/小火锅大闸蟹自助",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 4332,
-          "orderCount": 2
-        },
-        {
-          "name": "香港+澳门5日半自助游丨纯玩无购物",
-          "rawCategory": "出境",
-          "category": "travel",
-          "amount": 6998,
-          "orderCount": 1
-        },
-        {
-          "name": "上海虹桥美爵酒店·大闸蟹畅吃自助午餐/帝王蟹6人包厢套餐",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 0,
-          "orderCount": 2
         },
         {
           "name": "上海汾阳花园酒店·花园自助下午茶",
@@ -5360,7 +4440,35 @@
           "name": "金茂悦泰环球美食餐厅（金茂旗舰店）·鲜活波龙4人套餐",
           "rawCategory": "聚会餐",
           "category": "dining",
-          "amount": 588,
+          "amount": 1764,
+          "orderCount": 3
+        },
+        {
+          "name": "上海锦江饭店·4人西式套餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 3493,
+          "orderCount": 7
+        },
+        {
+          "name": "浦东喜来登由由大酒店·4人餐/6人餐/10人餐/小火锅大闸蟹自助",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 0,
+          "orderCount": 2
+        },
+        {
+          "name": "霞浦太姥山、下尾岛、海鲜美食高铁5日游丨纯玩无购物",
+          "rawCategory": "短线",
+          "category": "travel",
+          "amount": 4050,
+          "orderCount": 2
+        },
+        {
+          "name": "粤港潮楼海鲜中餐厅·4人品质套餐/6人鲜活波龙海鲜套餐/十人包房宴请套餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 698,
           "orderCount": 1
         },
         {
@@ -5378,32 +4486,88 @@
           "orderCount": 1
         },
         {
-          "name": "潮迹 潮汕手工牛肉丸250g/虾丸200g/墨鱼丸200g 5袋装（多规格选择）",
-          "rawCategory": "商品",
-          "category": "commerce",
-          "amount": 109,
-          "orderCount": 1
-        },
-        {
-          "name": "上海外高桥喜来登酒店·海鲜料理4人套餐+4人下午茶自助",
-          "rawCategory": "聚会餐",
-          "category": "dining",
-          "amount": 398,
-          "orderCount": 1
-        },
-        {
-          "name": "上海建工浦江皇冠假日酒店·畅吃海陆鲜皇冠自助晚餐",
+          "name": "上海虹桥美爵酒店·大闸蟹畅吃自助午餐/帝王蟹6人包厢套餐",
           "rawCategory": "聚会餐",
           "category": "dining",
           "amount": 0,
           "orderCount": 2
         },
         {
-          "name": "粤港潮楼海鲜中餐厅·4人品质套餐/6人鲜活波龙海鲜套餐/十人包房宴请套餐",
+          "name": "浦东嘉里大酒店·单人自助餐",
           "rawCategory": "聚会餐",
           "category": "dining",
-          "amount": 698,
+          "amount": 376,
           "orderCount": 1
+        },
+        {
+          "name": "越南全景7日游丨纯玩无购物（河内进胡志明出）",
+          "rawCategory": "出境",
+          "category": "travel",
+          "amount": 10598,
+          "orderCount": 1
+        },
+        {
+          "name": "【福利秒杀专属】上海静安洲际酒店 双人午市自助餐券",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 128,
+          "orderCount": 1
+        },
+        {
+          "name": "南极磷虾油",
+          "rawCategory": "商品",
+          "category": "commerce",
+          "amount": 98,
+          "orderCount": 1
+        },
+        {
+          "name": "年夜饭丨龙之梦太湖演艺城·钻石酒店3日",
+          "rawCategory": "短线",
+          "category": "travel",
+          "amount": 2798,
+          "orderCount": 1
+        },
+        {
+          "name": "百合居酒屋·双人套餐/新春小青龙4人餐（春节可用）",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 834,
+          "orderCount": 2
+        },
+        {
+          "name": "上海虹桥宾馆（郁锦香）",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 9
+        },
+        {
+          "name": "特价 | 马来西亚+新加坡7日游 | 纯玩无购物",
+          "rawCategory": "出境",
+          "category": "travel",
+          "amount": 47992,
+          "orderCount": 4
+        },
+        {
+          "name": "主题游 | 分餐制 | 不一样的黄山5天4晚",
+          "rawCategory": "主题游",
+          "category": "travel",
+          "amount": 40290,
+          "orderCount": 3
+        },
+        {
+          "name": "嘉兴浦龙酒店(湘家荡店)",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 14932,
+          "orderCount": 9
+        },
+        {
+          "name": "2天1晚（含1早1正）|上海西郊宾馆直播专用",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 14
         },
         {
           "name": "九井泽精致料理（金茂店）·落地景观4人餐/豪华4人餐",
@@ -5413,10 +4577,941 @@
           "orderCount": 1
         },
         {
+          "name": "上海东锦江希尔顿逸林酒店",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 4
+        },
+        {
+          "name": "上海明天广场JW万豪酒店·周中午市自助餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 768,
+          "orderCount": 4
+        },
+        {
+          "name": "【私域】上海世博桐森酒店-江景自助午餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 0,
+          "orderCount": 3
+        },
+        {
+          "name": "2天1晚（含1早1正）|上海东郊宾馆",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "版纳、普洱、景迈山双飞7日游丨纯玩无购物",
+          "rawCategory": "长线",
+          "category": "travel",
+          "amount": 8196,
+          "orderCount": 1
+        },
+        {
+          "name": "2天1晚 （含1早2正）| 崇明由由世御别墅酒店直播专属",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 3
+        },
+        {
+          "name": "爱达魔都号丨上海-济州-釜山-上海5日游",
+          "rawCategory": "出境游轮",
+          "category": "travel",
+          "amount": 4198,
+          "orderCount": 1
+        },
+        {
+          "name": "湖州南太湖雅高诺富特酒店",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 3
+        },
+        {
+          "name": "上海崇明金茂隐逸酒店",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 3
+        },
+        {
+          "name": "上海衡山北郊宾馆",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 3
+        },
+        {
+          "name": "江西庐山南昌滕王阁双高5日游丨纯玩无购物",
+          "rawCategory": "长线",
+          "category": "travel",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "2天1晚（含1早1正）|上海龙柏饭店",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 1794,
+          "orderCount": 10
+        },
+        {
+          "name": "3天2晚（含2早2正）丨安吉梦山水奢逸度假酒店",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "濮院梅尚度假酒店3天2晚套餐（含2早2正）",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 7192,
+          "orderCount": 4
+        },
+        {
+          "name": "【年夜饭】上海中星雅高铂尔曼大酒店（高级房2晚+自助早餐2顿+年夜饭+年初一自助晚餐）",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 2
+        },
+        {
+          "name": "新加坡+马来西亚（兰卡威+槟城+吉隆坡）8日游丨纯玩无购物",
+          "rawCategory": "出境",
+          "category": "travel",
+          "amount": 127743,
+          "orderCount": 11
+        },
+        {
+          "name": "上海建国宾馆·海鲜自助餐[外籍歌手驻唱]大促",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 348,
+          "orderCount": 1
+        },
+        {
+          "name": "上海龙之梦万丽酒店·58楼高空美景-双人下午茶",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 108,
+          "orderCount": 1
+        },
+        {
+          "name": "小鹭鹭（889广场店）超值4人餐/包房8人餐/包房10人餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 398,
+          "orderCount": 1
+        },
+        {
+          "name": "嘉兴月河客栈",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 2394,
+          "orderCount": 6
+        },
+        {
+          "name": "东方明珠电视塔+午餐+乘船游览浦江",
+          "rawCategory": "短线",
+          "category": "travel",
+          "amount": 5060,
+          "orderCount": 12
+        },
+        {
+          "name": "苏州东山宾馆3天2晚套餐（含2早2正）",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 1198,
+          "orderCount": 7
+        },
+        {
+          "name": "特价| 乌镇黄金水岸度假4日游 |包吃包住",
+          "rawCategory": "短线",
+          "category": "travel",
+          "amount": 3167,
+          "orderCount": 5
+        },
+        {
+          "name": "上海滴水湖洲际酒店",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "【新春套餐】上海滴水湖洲际酒店  (豪华房1晚+1顿早餐+1顿新春年夜饭)",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "特价丨奉贤海湾森林公园·青溪古镇1日",
+          "rawCategory": "短线",
+          "category": "travel",
+          "amount": 74,
+          "orderCount": 1
+        },
+        {
+          "name": "宁波四明湖红杉·覆卮山3日游丨纯玩无购物",
+          "rawCategory": "短线",
+          "category": "travel",
+          "amount": 140,
+          "orderCount": 1
+        },
+        {
+          "name": "【朱桢专属】【享帝王蟹/小青龙二选一】【周末、节假日不加价】（12人包房）上海四店通用壹天聚乐部",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 1688,
+          "orderCount": 4
+        },
+        {
+          "name": "主题游 | 分餐制 | 不一样的福州5天4晚",
+          "rawCategory": "主题游",
+          "category": "travel",
+          "amount": 7398,
+          "orderCount": 1
+        },
+        {
+          "name": "3天2晚（含2早2正1简餐）| 上海东方绿舟度假酒店（花园酒店）",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 3
+        },
+        {
           "name": "上海汾阳花园酒店·吉年超值四人套餐",
           "rawCategory": "聚会餐",
           "category": "dining",
           "amount": 518,
+          "orderCount": 1
+        },
+        {
+          "name": "上海新锦江大酒店·4楼宴会厅·欢聚4人套餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 498,
+          "orderCount": 1
+        },
+        {
+          "name": "潮迹 潮汕手工牛肉丸250g/虾丸200g/墨鱼丸200g 5袋装（多规格选择）",
+          "rawCategory": "商品",
+          "category": "commerce",
+          "amount": 109,
+          "orderCount": 1
+        },
+        {
+          "name": "【年夜饭】上海静安雅高铂尔曼酒店",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "香港+澳门5日半自助游丨纯玩无购物",
+          "rawCategory": "出境",
+          "category": "travel",
+          "amount": 6998,
+          "orderCount": 1
+        },
+        {
+          "name": "【年夜饭】上海佘山世茂洲际酒店(世茂深坑酒店)(豪华房石榴石主题1晚+1顿早餐+1顿年夜饭)",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "上海佘山世茂洲际酒店(世茂深坑酒店)",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 2
+        },
+        {
+          "name": "上海松江凯悦酒店",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 4
+        },
+        {
+          "name": "【年夜饭】上海银星皇冠假日酒店（高级房/电影主题房2晚+自助早餐2顿+年夜饭+年初一自助晚餐）（6人起订）",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 7710,
+          "orderCount": 2
+        },
+        {
+          "name": "丽水云和梯田、古堰画乡4日游丨纯玩无购物",
+          "rawCategory": "短线",
+          "category": "travel",
+          "amount": 2128,
+          "orderCount": 1
+        },
+        {
+          "name": "壹天聚乐部- 上海亚新店（时光主题馆）",
+          "rawCategory": "壹日聚",
+          "category": "dining",
+          "amount": 1688,
+          "orderCount": 1
+        },
+        {
+          "name": "上海国际旅游度假区富邑酒店（原上海浦东东郊逸扉酒店）",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 3
+        },
+        {
+          "name": "常熟虞山诺富特酒店",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 998,
+          "orderCount": 2
+        },
+        {
+          "name": "【年夜饭】证大美爵酒店-双人自助年夜饭（加享高级客房1间含双早）/六人新春套餐(除夕可用)/十人新春套餐(除夕可用)",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "【私域】醉辉皇·精选3人套餐/精选6人套餐/豪华宴请10人套餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 291,
+          "orderCount": 1
+        },
+        {
+          "name": "苏州国际会议酒店3天2晚套餐（专享）",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 3
+        },
+        {
+          "name": "苏州金鸡湖凯宾斯基大酒店",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 3
+        },
+        {
+          "name": "【年夜饭】苏州金鸡湖凯宾斯基大酒店（豪华高尔夫房1晚+自助早餐1顿+年夜饭）",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "苏州太湖假日酒店直播专用",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 3
+        },
+        {
+          "name": "杭州黄龙饭店",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 3189,
+          "orderCount": 3
+        },
+        {
+          "name": "苏州万豪酒店",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 1316,
+          "orderCount": 2
+        },
+        {
+          "name": "特价丨九寨沟、剑门关双飞6日游（九寨沟五钻酒店）丨纯玩无购物",
+          "rawCategory": "长线",
+          "category": "travel",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "出境丨美国个人签证 含EVUS 不含加急费（君威）",
+          "rawCategory": "出境",
+          "category": "travel",
+          "amount": 4173,
+          "orderCount": 1
+        },
+        {
+          "name": "南京黄埔大酒店",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "【年夜饭】南京黄埔大酒店（特色标准间/豪华大床房2晚+自助早餐2顿+年夜饭+年初一晚餐）",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "壹天聚乐部-上海世博店（世界之窗主题馆）",
+          "rawCategory": "壹日聚",
+          "category": "dining",
+          "amount": 1988,
+          "orderCount": 1
+        },
+        {
+          "name": "3天2晚（含2早2正）丨君澜桐庐宾馆",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 998,
+          "orderCount": 1
+        },
+        {
+          "name": "苏州知音温德姆至尊酒店直播专用（双十一）",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 898,
+          "orderCount": 5
+        },
+        {
+          "name": "意大利一地深度+西西里岛16日游丨纯玩无购物",
+          "rawCategory": "出境",
+          "category": "travel",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "广西北海、防城港双飞5日游（2晚连住水屋）丨纯玩无购物",
+          "rawCategory": "长线",
+          "category": "travel",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "港珠澳、深圳、惠州双飞6日美食之旅丨纯玩无购物",
+          "rawCategory": "长线",
+          "category": "travel",
+          "amount": 8398,
+          "orderCount": 2
+        },
+        {
+          "name": "3天2晚（含2早2正）丨浦江仙华檀宫国际度假酒店",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 2694,
+          "orderCount": 2
+        },
+        {
+          "name": "苏州树山书香世家温泉酒店3天2晚套餐（含2早2正）",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 2
+        },
+        {
+          "name": "【新春套餐】苏州树山书香世家温泉酒店3天2晚套餐（含2早2正）",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "苏州湾华邑温泉度假酒店",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 2
+        },
+        {
+          "name": "8.8元+1688元黄金雪蟹炒年糕12人包房-壹天聚乐部上海四店通用聚会套餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 1696.8,
+          "orderCount": 2
+        },
+        {
+          "name": "【年夜饭】上海东方绿舟度假酒店（花园酒店）（1晚/2晚）",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "濮院时尚古镇1日游丨纯玩无购物",
+          "rawCategory": "短线",
+          "category": "travel",
+          "amount": 236,
+          "orderCount": 1
+        },
+        {
+          "name": "3天2晚（含2早2正）| 诸暨希尔顿酒店",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 3
+        },
+        {
+          "name": "2天1晚 上海世博滨江大酒店城景房+自助早餐+自助午餐+申园门票（周末升级自助晚餐）",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 878,
+          "orderCount": 4
+        },
+        {
+          "name": "澳门4天3晚丨机票+澳门索菲特酒店",
+          "rawCategory": "出境",
+          "category": "travel",
+          "amount": 16790,
+          "orderCount": 2
+        },
+        {
+          "name": "湖州西塞臻悦度假酒店直播专享",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 898,
+          "orderCount": 1
+        },
+        {
+          "name": "濮院濮锦大酒店3天2晚套餐（含2早2正）",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 1988,
+          "orderCount": 1
+        },
+        {
+          "name": "3天2晚（含2早2正）丨南京幸庄金陵酒店",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 598,
+          "orderCount": 1
+        },
+        {
+          "name": "盐官潮乐之城1日游丨纯玩无购物",
+          "rawCategory": "短线",
+          "category": "travel",
+          "amount": 118.01,
+          "orderCount": 1
+        },
+        {
+          "name": "3天2晚（含2早2正）丨湖州慧心谷绿奢度假村",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 2196,
+          "orderCount": 3
+        },
+        {
+          "name": "【年夜饭】上海光大国际大酒店（商务房1晚+自助早餐1顿+年夜饭）",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "【年夜饭】太湖龙之梦古镇大酒店",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 11880,
+          "orderCount": 1
+        },
+        {
+          "name": "3天2晚（含2早2正）丨湖州桃源TAOYUAN莫干山奢度假庄园酒店",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "4天3晚（含3早3正）丨湖州桃源TAOYUAN莫干山奢度假庄园酒店",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "苏州阳澄湖澜廷酒店",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 779,
+          "orderCount": 1
+        },
+        {
+          "name": "【秒杀】健美创研花香护手霜30g*10支  (味道随机）",
+          "rawCategory": "商品",
+          "category": "commerce",
+          "amount": 5,
+          "orderCount": 1
+        },
+        {
+          "name": "河南安阳、太行大峡谷卧高7日游丨纯玩无购物（5晚连住）",
+          "rawCategory": "长线",
+          "category": "travel",
+          "amount": 7198,
+          "orderCount": 1
+        },
+        {
+          "name": "上海国际饭店",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 1996,
+          "orderCount": 9
+        },
+        {
+          "name": "【年夜饭】 南京丽笙精选度假酒店（高级园景精选房2晚+2顿早餐+1顿年夜饭+1顿自助晚餐）",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 12990,
+          "orderCount": 1
+        },
+        {
+          "name": "嘉兴万豪酒店",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 2
+        },
+        {
+          "name": "8.8元+1688元小青龙聚会套餐-12人包房-壹天聚乐部上海四店通用（MFW）",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "主题游 | 分餐制 | 不一样的武夷山5天4晚",
+          "rawCategory": "主题游",
+          "category": "travel",
+          "amount": 8344,
+          "orderCount": 2
+        },
+        {
+          "name": "温州秋游·文成百丈漈美食高铁5日游 | 纯玩无购物",
+          "rawCategory": "短线",
+          "category": "travel",
+          "amount": 2570,
+          "orderCount": 1
+        },
+        {
+          "name": "窑湖小镇·窑厂度假酒店3日丨纯玩无购物",
+          "rawCategory": "短线",
+          "category": "travel",
+          "amount": 1398,
+          "orderCount": 1
+        },
+        {
+          "name": "【新春套餐】嘉兴万豪酒店（豪华房/景观房1晚+自助早餐1顿+1顿新春团圆饭）",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 3
+        },
+        {
+          "name": "3天2晚（含2早2正）丨杭州新安江雅高瑞享酒店",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "【新春套餐】上海龙柏饭店（标准房1晚+1顿早餐+1顿年夜饭）",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 2
+        },
+        {
+          "name": "3天2晚（含2早2正）| 余姚四明湖开元名都度假酒店",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 798,
+          "orderCount": 1
+        },
+        {
+          "name": "主题游 | 分餐制 | 不一样的漳州+金门7天6晚",
+          "rawCategory": "主题游",
+          "category": "travel",
+          "amount": 23983,
+          "orderCount": 7
+        },
+        {
+          "name": "3天2晚套餐丨湖州西塞臻悦度假酒店",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 5388,
+          "orderCount": 1
+        },
+        {
+          "name": "马来西亚全景深度9日游丨纯玩无购物",
+          "rawCategory": "出境",
+          "category": "travel",
+          "amount": 47996,
+          "orderCount": 5
+        },
+        {
+          "name": "主题游 | 分餐制 | 不一样的广州5天4晚",
+          "rawCategory": "主题游",
+          "category": "travel",
+          "amount": 9998,
+          "orderCount": 1
+        },
+        {
+          "name": "【年夜饭】绍兴世茂皇冠假日酒店（城景高级房2晚+自助早餐2顿+年夜饭+年初一自助晚餐）",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 4094,
+          "orderCount": 1
+        },
+        {
+          "name": "3天2晚（含2早2正）丨苏州阳澄半岛英迪格酒店",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 1298,
+          "orderCount": 3
+        },
+        {
+          "name": "5天4晚+含4早9正（5顿午市简餐+4顿晚市桌餐）丨绍兴丁香花园酒店",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 2
+        },
+        {
+          "name": "扬州皇冠假日酒店直播专用",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 4
+        },
+        {
+          "name": "主题游 | 分餐制 | 不一样的厦门5天4晚",
+          "rawCategory": "主题游",
+          "category": "travel",
+          "amount": 8598,
+          "orderCount": 1
+        },
+        {
+          "name": "南京紫金山庄",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 2200,
+          "orderCount": 2
+        },
+        {
+          "name": "【私域】崇明由由世御别墅酒店",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 1168,
+          "orderCount": 1
+        },
+        {
+          "name": "爱达地中海号丨沙巴-文莱-长滩-厦门11日游丨纯玩无购物",
+          "rawCategory": "出境游轮",
+          "category": "travel",
+          "amount": 41995,
+          "orderCount": 2
+        },
+        {
+          "name": "【年夜饭】上海东锦江希尔顿逸林酒店（标准房1晚+自助早餐1顿+年夜饭）",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 6990,
+          "orderCount": 1
+        },
+        {
+          "name": "【年夜饭】上海虹桥绿地铂瑞酒店（超级高级房2晚+自助早餐两顿+年三十自助晚餐+年初一自助晚餐）",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 6594,
+          "orderCount": 1
+        },
+        {
+          "name": "3天2晚（含2早2正）丨桐庐海博大酒店",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "上海静安雅高铂尔曼酒店",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 2
+        },
+        {
+          "name": "越南全景7日游丨纯玩无购物",
+          "rawCategory": "出境",
+          "category": "travel",
+          "amount": 11198,
+          "orderCount": 1
+        },
+        {
+          "name": "【年夜饭】上海松江凯悦酒店（城景房1晚+1顿早餐+1顿年夜饭）",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "江西婺女洲、三清山、葛仙村 、望仙谷双高6日丨纯玩无购物",
+          "rawCategory": "长线",
+          "category": "travel",
+          "amount": 10697,
+          "orderCount": 1
+        },
+        {
+          "name": "美国旧金山+夏威夷跳岛20日游 | 纯玩无购物",
+          "rawCategory": "出境",
+          "category": "travel",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "宣城落羽红杉·月亮湾3日游丨纯玩无购物",
+          "rawCategory": "短线",
+          "category": "travel",
+          "amount": 3196,
+          "orderCount": 1
+        },
+        {
+          "name": "大江户温泉物语·浴资+寿喜锅套餐",
+          "rawCategory": "聚会餐",
+          "category": "dining",
+          "amount": 198,
+          "orderCount": 2
+        },
+        {
+          "name": "4天3晚（含3早3正）丨湖州慧心谷绿奢度假村",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 2
+        },
+        {
+          "name": "【年夜饭】濮院古镇濮侍郎酒店（酒店住宿2晚+自助早餐2顿+年夜饭+年初一晚餐）",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 12342,
+          "orderCount": 1
+        },
+        {
+          "name": "2天1晚 （1早1正）|上海银星皇冠假日酒店",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 2
+        },
+        {
+          "name": "3天2晚（含2早2正）丨缙云辰舜开元名都酒店",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "【年夜饭】拈花湾波罗蜜多酒店（景观房2晚+自助早餐2顿+年夜饭+年初一自助晚餐）",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 15588,
+          "orderCount": 1
+        },
+        {
+          "name": "4天3晚（含3早3正）| 武义唐风温泉度假村 （温泉季含3早7正+每日自助下午茶）",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 5440,
+          "orderCount": 1
+        },
+        {
+          "name": "4天3晚（含3早3正）丨安吉梦山水奢逸度假酒店",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "[年夜饭]上海外高桥喜来登酒店(豪华房1晚+自助早餐1顿+年夜饭）（含3间房）",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 4999,
+          "orderCount": 1
+        },
+        {
+          "name": "特价丨桂林、阳朔、柳州双飞6日游丨纯玩无购物",
+          "rawCategory": "长线",
+          "category": "travel",
+          "amount": 6048,
+          "orderCount": 1
+        },
+        {
+          "name": "澳门4天3晚丨机票+澳门威尼斯人酒店",
+          "rawCategory": "出境",
+          "category": "travel",
+          "amount": 6179,
+          "orderCount": 1
+        },
+        {
+          "name": "泉州、漳州、金门高动6日游",
+          "rawCategory": "长线",
+          "category": "travel",
+          "amount": 6798,
+          "orderCount": 1
+        },
+        {
+          "name": "3天2晚（含2早2正）丨杭州青山湖美爵酒店",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 1996,
+          "orderCount": 2
+        },
+        {
+          "name": "南京大吉温泉度假村",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 584,
+          "orderCount": 1
+        },
+        {
+          "name": "南京玄武饭店",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "上海伊敦康得思酒店(吴淞口邮轮港店)",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "【年夜饭】溧阳水西·天目湖酒店（荷风高级房2晚+2顿早餐+1顿年夜饭+1顿年初一晚餐）",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 3594,
+          "orderCount": 1
+        },
+        {
+          "name": "3天2晚（含2早2正）丨绍兴丁香花园酒店",
+          "rawCategory": "外地酒店",
+          "category": "hotel",
+          "amount": 0,
+          "orderCount": 1
+        },
+        {
+          "name": "【私域】上海龙柏饭店（房券秒杀）",
+          "rawCategory": "上海酒店",
+          "category": "hotel",
+          "amount": 0,
           "orderCount": 1
         }
       ],
@@ -5425,22 +5520,22 @@
         "orderCount": 37
       },
       "unknownCategories": [],
-      "unknownSourceOrders": 135,
+      "unknownSourceOrders": 139,
       "checks": [
         {
           "key": "scan_totals",
-          "left": 5416,
-          "right": 5416
+          "left": 5523,
+          "right": 5523
         }
       ]
     },
-    "sourceLastRecorded": "2026-12-10",
+    "sourceLastRecorded": "2026-12-11",
     "totals": {
-      "sessions": 103,
+      "sessions": 105,
       "programs": 27,
-      "scans": 5416,
-      "orders": 208,
-      "amount": 1641597.11
+      "scans": 5523,
+      "orders": 224,
+      "amount": 1705446.11
     }
   }
 }
