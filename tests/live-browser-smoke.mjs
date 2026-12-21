@@ -163,8 +163,12 @@ async function main(){
   await cdp('Network.setBlockedURLs',{urls:['*workers.dev*','*urban-channel-sync.netlify.app*']});
   await cdp('Page.navigate',{url:url+(url.includes('?')?'&':'?')+'all_apis_blocked=1'});
   await sleep(15000);
-  const offline=await evaluate("({mirror:window.UrbanSync?.api?.mirrorLoaded,online:window.UrbanSync?.api?.online,rows:records.length})");
-  assert(offline.mirror&&offline.rows===published.snapshot.records.length&&!offline.online,'all APIs blocked must retain mirror and disable publishing');
+  const offline=await evaluate("({mirror:window.UrbanSync?.api?.mirrorLoaded,online:window.UrbanSync?.api?.online,rows:records.length,scans:records.reduce((n,r)=>n+r.scans,0)})");
+  // A cached cloud snapshot newer than the mirror is also retained data; the
+  // intent is: mirror loaded, publishing disabled, data not blanked.
+  const retainedMirror=offline.rows===published.snapshot.records.length&&offline.scans===published.snapshot.totals.scans;
+  const retainedCloud=offline.rows===cloud.snapshot.records.length&&offline.scans===cloud.snapshot.totals.scans;
+  assert(offline.mirror&&!offline.online&&(retainedMirror||retainedCloud),'all APIs blocked must retain mirror and disable publishing');
   console.log('PASS: live desktop/mobile and simulated mainland static fallback');
 }
 try{await main()}catch(error){
