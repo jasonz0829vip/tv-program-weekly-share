@@ -149,7 +149,13 @@ async function main(){
   console.log('Mainland Worker-block simulation:',JSON.stringify(china));
   assert(china.title==='都市频道经营驾驶舱'&&china.mirror,'mainland user should still load shared report without workers.dev');
   const published=await json(new URL('data/current.json',url));
-  assert(china.version===china.staticVersion&&china.rows===published.snapshot.records.length&&china.scans===published.snapshot.totals.scans,'public mirror must remain consistent with its published source');
+  // The mirror syncs on a schedule, so right after a publish the cloud version
+  // is legitimately ahead of the mirror. Assert each layer against its own
+  // source: mirror version matches the mirror file, applied rows match cloud.
+  assert(china.staticVersion===published.version,'mirror version must match the published mirror file');
+  let cloud=await json('https://tv-program-weekly-sync.jasonz0829vip.workers.dev/api/current');
+  if(china.version!==cloud.version){await sleep(3000);cloud=await json('https://tv-program-weekly-sync.jasonz0829vip.workers.dev/api/current');}
+  assert(china.version===cloud.version&&china.rows===cloud.snapshot.records.length&&china.scans===cloud.snapshot.totals.scans,'applied snapshot must match the cloud source');
   assert(china.cloudOnline===true,'Netlify upload gateway must work when workers.dev is blocked');
   const activeGateway=await evaluate("window.UrbanSync?.api?.activeBase");
   assert(activeGateway==='https://urban-channel-sync.netlify.app','fallback must use the deployed Netlify gateway');
