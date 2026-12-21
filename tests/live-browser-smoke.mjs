@@ -1,5 +1,5 @@
 import {spawn} from 'node:child_process';
-import {mkdtempSync,rmSync} from 'node:fs';
+import {mkdtempSync,rmSync,readFileSync} from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 
@@ -60,11 +60,15 @@ async function evaluate(expression){
 function assert(x,message){if(!x)throw Error('SMOKE FAIL: '+message)}
 async function main(){
   // The push workflow may start before Pages finishes serving the new assets.
+  // Derive the expected parser reference from this checkout's index.html so a
+  // cache-buster bump cannot leave the smoke test waiting for a stale version.
+  const parserRef=readFileSync(new URL('../index.html',import.meta.url),'utf8').match(/excel-import\.js\?v=[^"']+/)?.[0];
+  assert(parserRef,'index.html must reference a versioned excel-import.js');
   let currentParser=false;
   for(let i=0;i<36;i++){
     const index=await fetch(url+'&release_check='+Date.now()).then(r=>r.text());
-    const parser=await fetch(new URL('excel-import.js?v=2.1.6&release_check='+Date.now(),url)).then(r=>r.text());
-    if(index.includes('excel-import.js?v=2.1.6')&&parser.includes('function worksheetRows(')){currentParser=true;break;}
+    const parser=await fetch(new URL(parserRef+'&release_check='+Date.now(),url)).then(r=>r.text());
+    if(index.includes(parserRef)&&parser.includes('function worksheetRows(')){currentParser=true;break;}
     await sleep(5000);
   }
   assert(currentParser,'Pages must serve the native-number parser and cache-busted script reference');

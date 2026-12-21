@@ -25,8 +25,9 @@ test('Mainland-readable static JSON mirrors a full validated cloud version, neve
 
 test('Original GitHub Pages URL and public mirror remain the primary read path',()=>{
   assert.equal(conf.mirrorPath,'data/current.json');
-  assert.equal(conf.apiBase,workerOrigin);
+  assert.equal(conf.apiBase,'https://urban-channel-sync.netlify.app');
   assert.ok(Array.isArray(conf.apiFallbacks));
+  assert.ok(conf.apiFallbacks.includes(workerOrigin));
   assert.match(source,/async function refreshPublishedMirror/);
   assert.match(source,/await refreshPublishedMirror\(true\)/);
   assert.match(source,/API\.gateways/);
