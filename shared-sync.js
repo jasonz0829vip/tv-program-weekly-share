@@ -51,7 +51,7 @@ async function request(path,options={}){
   let lastFailure;
   for(const base of ordered){
     const controller=new AbortController();
-    const timeout=setTimeout(()=>controller.abort(),ordered.length>1?6000:15000);
+    const timeout=setTimeout(()=>controller.abort(),15000);
     try{
       const res=await fetch(base+path,{...options,signal:controller.signal,cache:'no-store'});
       let payload;
@@ -489,7 +489,7 @@ async function restoreVersion(version){
 async function initialize(){
   try{refreshScheduleAdvice()}catch(error){console.warn('排播建议核验尚未完成',error)}
   try{
-    const res=await fetch('sync-config.json?_=20261020-dual',{cache:'no-store'});
+    const res=await fetch('sync-config.json?_=20261221-gateway',{cache:'no-store'});
     const conf=res.ok?await res.json():{};
     API.base=cleanBase(conf.apiBase);
     API.mirrorPath=typeof conf.mirrorPath==='string'&&/^data\/[\w.-]+\.json$/.test(conf.mirrorPath)?conf.mirrorPath:'data/current.json';
