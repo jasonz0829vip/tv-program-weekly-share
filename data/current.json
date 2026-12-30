@@ -1,13 +1,13 @@
 {
   "ok": true,
-  "version": "2026-12-29T04-41-18-757Z-d585f0c3",
-  "updatedAt": "2026-12-29T04:41:18.757Z",
-  "mirroredAt": "2026-12-29T12:51:24.172Z",
+  "version": "2026-12-30T07-27-35-580Z-8bb7b38e",
+  "updatedAt": "2026-12-30T07:27:35.580Z",
+  "mirroredAt": "2026-12-30T08:37:22.462Z",
   "snapshot": {
     "schemaVersion": 2,
     "source": {
       "name": "都市频道脱敏经营汇总",
-      "hash": "171dd61a0bcd5885e7b7b170c1b7a27cdbc1d8f43e485f6372518338b6d14407",
+      "hash": "b4c83cb4aafc1356c8d971ab6b6620e505811372c3f288193134b403550ce419",
       "sheets": 30,
       "notes": "此文件仅包含已核验的经营场次、线路、金额和指标。原始Excel、客户身份信息不公开。"
     },
@@ -3944,6 +3944,36 @@
       },
       {
         "date": "2026-12-29",
+        "program": "不一样的漳州+金门7天6晚",
+        "type": "重播",
+        "startTime": "17:30",
+        "scans": 45,
+        "orders": 4,
+        "first30": 43,
+        "after30": 2,
+        "phone": 1,
+        "group": null,
+        "fiveMinute": {
+          "mode": "increment",
+          "values": [
+            0,
+            9,
+            12,
+            7,
+            10,
+            5
+          ],
+          "source": {
+            "sheet": "不一样漳州金门",
+            "valueCells": "C89:C94",
+            "timeCells": "B89:B94",
+            "totalCell": "C101",
+            "definition": "原始Excel对应时段新增扫码数"
+          }
+        }
+      },
+      {
+        "date": "2026-12-29",
         "program": "港珠澳",
         "type": "重播",
         "startTime": "09:30",
@@ -3968,6 +3998,36 @@
             "valueCells": "C132:C137",
             "timeCells": "B132:B137",
             "totalCell": "C142",
+            "definition": "原始Excel对应时段新增扫码数"
+          }
+        }
+      },
+      {
+        "date": "2026-12-30",
+        "program": "不一样的漳州+金门7天6晚",
+        "type": "重播",
+        "startTime": "09:30",
+        "scans": 27,
+        "orders": 3,
+        "first30": 26,
+        "after30": 1,
+        "phone": 0,
+        "group": null,
+        "fiveMinute": {
+          "mode": "increment",
+          "values": [
+            1,
+            4,
+            4,
+            4,
+            8,
+            5
+          ],
+          "source": {
+            "sheet": "不一样漳州金门",
+            "valueCells": "C104:C109",
+            "timeCells": "B104:B109",
+            "totalCell": "C114",
             "definition": "原始Excel对应时段新增扫码数"
           }
         }
@@ -4130,9 +4190,9 @@
       },
       {
         "program": "不一样的漳州+金门7天6晚",
-        "amount": 156189.16,
-        "fullOrders": 13,
-        "fullPersons": 26,
+        "amount": 204213.16,
+        "fullOrders": 15,
+        "fullPersons": 34,
         "source": "汇总数据 F:G:H"
       },
       {
@@ -4172,7 +4232,7 @@
           "崇明金茂隐逸酒店年夜饭": 1724,
           "上海中星雅高铂尔曼酒店年夜饭": 1364.1,
           "希腊+土耳其（星瀚邮轮）": 26995.5,
-          "不一样的漳州+金门7天6晚": 6007.28,
+          "不一样的漳州+金门7天6晚": 6006.27,
           "斯里兰卡9日游": 10484.29
         },
         "source": "Excel 汇总数据 I1 列",
@@ -4451,21 +4511,21 @@
           "sourceRow": 153,
           "scanCount": 56,
           "paidByOrder": 1,
-          "followingUp": 2,
+          "followingUp": 0,
           "notInterested": 0,
-          "unclassifiedRemainder": 53,
+          "unclassifiedRemainder": 55,
           "paidAmount": 53991,
           "otherConsumptionAmount": 2570
         },
         {
           "sourceProduct": "不一样的漳州+金门7天6晚",
           "sourceRow": 157,
-          "scanCount": 304,
-          "paidByOrder": 13,
+          "scanCount": 376,
+          "paidByOrder": 15,
           "followingUp": 0,
           "notInterested": 0,
-          "unclassifiedRemainder": 291,
-          "paidAmount": 156189.16,
+          "unclassifiedRemainder": 361,
+          "paidAmount": 204213.16,
           "otherConsumptionAmount": 45073
         },
         {
@@ -6746,18 +6806,18 @@
       "checks": [
         {
           "key": "scan_totals",
-          "left": 6587,
-          "right": 6587
+          "left": 6659,
+          "right": 6659
         }
       ]
     },
-    "sourceLastRecorded": "2026-12-29",
+    "sourceLastRecorded": "2026-12-30",
     "totals": {
-      "sessions": 132,
+      "sessions": 134,
       "programs": 28,
-      "scans": 6587,
-      "orders": 282,
-      "amount": 2779701.48
+      "scans": 6659,
+      "orders": 289,
+      "amount": 2827725.48
     }
   }
 }
